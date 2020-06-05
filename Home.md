@@ -1,10 +1,9 @@
 # Functionalities to implement
 
 * Infer organism from which samples were derived
-* Infer read layout
-- single vs paired
-- stranded/unstranded
-- sense/antisense for each mate
+* Infer read layout: single vs paired
+* Infer read layout: stranded/unstranded
+* Infer read layout: sense/antisense for each mate
 * Infer sequences of any adapters present in reads
 
 ## Stretch goals
