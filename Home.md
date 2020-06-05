@@ -1,0 +1,10 @@
+# Functionalities to implement
+
+Infer organism from which samples were derived
+Infer read layout
+- single vs paired
+- stranded/unstranded
+- sense/antisense for each mate
+Infer sequences of any adapters present in reads
+Infer type of captured molecule (RNA, DNA)
+Infer method type (RNA-Seq vs CLIP vs A-Seq etc.)
