@@ -13,7 +13,7 @@
 
 ## Issues to add
 
-* validate against duplicate IDs
+* validate against duplicate IDs and the issues mentioned in the [ValidateFastq](tool)
 * handle SRA library types
 * handle potential mates for unknown file types (mapping)
 * check SRA metadata
