@@ -28,6 +28,5 @@
 * Implement/update any required **models and enumerators** in `htsinfer/models.py`
 * Add any required **exceptions** to `htsinfer/exceptions.py`
 * See if there's anything to add to the **CI config** (`.travis.yml`) and make sure that all commands listed in the `script` section run fine before pushing (including all tests and linters)
-* Make sure all test files and data files added have meaningful names
-* Add data files required by a functionality in a directory `data/` in the project root
-* Make sure to update any dependencies, if necessary
+* Make sure all test and **data** files added have meaningful names; add data files required by a functionality in a directory `data/` in the project root
+* Make sure to update any **dependencies**, if necessary
